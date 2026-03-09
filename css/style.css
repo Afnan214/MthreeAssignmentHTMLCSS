@@ -1,0 +1,95 @@
+html,
+body {
+    margin: 0;
+    background-color: white;
+}
+
+
+.hero {
+    position: relative;
+    background-image: url("../images/hero_background.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    border-bottom-left-radius: 80% 8%;
+    border-bottom-right-radius: 80% 8%;
+    overflow: hidden;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.navbar {
+    position: absolute;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.cards-section {
+    position: relative;
+    z-index: 3;
+    margin-top: -170px;
+}
+
+.btn-gradient-orange {
+    background: linear-gradient(to right, #ff9c2b, #FF416C);
+    border: none;
+    color: white;
+    transition: transform 0.2s ease;
+    width: 250px;
+}
+
+.btn-primary {
+    background-color: #f3962b;
+    border-color: #f3962b;
+}
+
+.btn-primary:hover {
+    background-color: #f7a240;
+    border-color: #f7a240;
+}
+
+.btn-outline-primary {
+    color: black;
+    border-color: transparent;
+}
+
+.btn-outline-primary:hover {
+    color: white;
+    border-color: transparent;
+    background-color: grey;
+}
+
+.primary-card {
+    background: #f3962b;
+}
+
+.btn-secondary {
+    background-color: white;
+    color: black;
+    border-color: transparent;
+}
+
+.btn-secondary:hover {
+    background-color: grey;
+    color: white;
+    border-color: transparent;
+}
+
+.btn-outline-secondary {
+    border-color: transparent;
+    color: white;
+}
+
+.btn-outline-secondary:hover {
+    background-color: transparent;
+    border-color: transparent;
+    color: black;
+}
